@@ -1205,6 +1205,7 @@ function Orders({orders,setOrders,customers,setCustomers,products,integrations,t
           </>)}
         />
       </div>
+      )}
 
       {modal&&(
         <Modal title={modal==="add"?"Create New Order":"Edit Order"} onClose={()=>setModal(null)} onSave={save} wide>
