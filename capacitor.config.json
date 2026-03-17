@@ -1,0 +1,15 @@
+{
+  "appId": "com.kaarigai.crm",
+  "appName": "Kaarigai CRM",
+  "webDir": "build",
+  "android": {
+    "backgroundColor": "#6E1422"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "backgroundColor": "#6E1422",
+      "showSpinner": false
+    }
+  }
+}
